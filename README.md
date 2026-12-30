@@ -20,11 +20,11 @@ Based in **Ahmedabad, Gujarat, India**.
 
 ## Experience
 
-| Role | Company | Dates | Scope |
-|---|---|---|---|
-| **Dedicated Senior Test Consultant** | **ParentPay Group** *(via Waytoweb Solutions, UK Remote)* | Jun 2023 – Present | End-to-end payments, refunds, retries, third-party integrations, record matching & duplicate handling, FCM token/notification RCA, SQL Server validation, and BrowserStack testing. |
-| **Senior QA Executive** | **Waytoweb Solutions** *(Ahmedabad)* | Feb 2022 – Present | Azure DevOps release sign-off, junior QA mentoring, enterprise booking Domain SME (**Shell, Intel, Jaguar Land Rover**, European universities), and sole QA across client builds including **Fatoora** (e-invoicing with PayPal & Moyasar), **Smartguy** (POS & inventory), **Suixan** (crypto & KYC), **Bullspree** (wallet gaming), **Mykarrier**, and **Onedigiflow**. |
-| **QA Executive** | **Safal Infotech Pvt. Ltd.** *(Ahmedabad)* | Jan 2020 – Feb 2022 | Web/mobile functional and regression testing, defect lifecycle management, supporting junior QAs, and leading QA for Request Quote & E-Sign modules (UK clients). |
+| Role & Timeline | Scope |
+|---|---|
+| **Dedicated Senior Test Consultant**<br>ParentPay Group *(via Waytoweb Solutions, UK Remote)*<br>Jun 2023 – Present | End-to-end payments, refunds, retries, third-party integrations, record matching & duplicate handling, FCM token/notification RCA, SQL Server validation, and BrowserStack testing. |
+| **Senior QA Executive**<br>Waytoweb Solutions *(Ahmedabad)*<br>Feb 2022 – Present | Azure DevOps release sign-off, junior QA mentoring, enterprise booking Domain SME (**Shell, Intel, Jaguar Land Rover**, European universities), and sole QA across client builds including **Fatoora** (e-invoicing with PayPal & Moyasar), **Smartguy** (POS & inventory), **Suixan** (crypto & KYC), **Bullspree** (wallet gaming), **Mykarrier**, and **Onedigiflow**. |
+| **QA Executive**<br>Safal Infotech Pvt. Ltd. *(Ahmedabad)*<br>Jan 2020 – Feb 2022 | Web/mobile functional and regression testing, defect lifecycle management, supporting junior QAs, and leading QA for Request Quote & E-Sign modules (UK clients). |
 
 ## Testing & Tooling Stack
 
